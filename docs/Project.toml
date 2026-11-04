@@ -1,0 +1,11 @@
+[deps]
+Changelog = "5217a498-cd5d-4ec6-b8c2-9b85a09b6e3e"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+DocumenterInterLinks = "d12716ef-a0f6-4df4-a9f1-a5a34e75c656"
+ImGuiColorTextEdit = "8ec809b2-7a8c-4a4f-9b1b-13e219bd12cd"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+LiveServer = "16fef848-5104-11e9-1b77-fb7a48bbb589"
+MarkdownAST = "d0879d2d-cac2-40c8-9cee-1863dc0c7391"
+
+[sources]
+ImGuiColorTextEdit = {path = ".."}

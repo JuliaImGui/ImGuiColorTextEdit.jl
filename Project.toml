@@ -1,0 +1,19 @@
+name = "ImGuiColorTextEdit"
+uuid = "8ec809b2-7a8c-4a4f-9b1b-13e219bd12cd"
+version = "1.0.0"
+authors = ["JamesWrigley <james@puiterwijk.org>"]
+
+[deps]
+CEnum = "fa961155-64e5-5f13-b03f-caf6b980ea82"
+CImGui = "5d785b6c-b76f-510e-a07c-3070796c7e87"
+DocStringExtensions = "ffbed154-4ef7-542d-bbb7-c09d3a79fcae"
+REPL = "3fa0cd96-eef1-5676-8a61-b3b8758bbffb"
+cimCTE_jll = "a57801af-bae8-5e4f-8e8f-29311cdfcb20"
+
+[compat]
+CEnum = "0.5, 1"
+CImGui = "10"
+DocStringExtensions = "0.9, 0.10"
+REPL = "1"
+cimCTE_jll = "1"
+julia = "1.11"

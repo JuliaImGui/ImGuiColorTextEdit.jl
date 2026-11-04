@@ -1,0 +1,26 @@
+[general]
+library_name = "libcimCTE"
+module_name = "lib"
+prologue_file_path = "./prologue.jl"
+output_ignorelist = [
+    "API",
+    "EXTERN",
+    "CIMGUI_API",
+    "CONST",
+    "CIMGUICTE_INCLUDED",
+]
+
+auto_mutability = false
+
+[codegen]
+field_access_method_list = [
+    "DocPos_c",
+    "DocSelection_c",
+    "VisPos_c",
+    "Glyph",
+    "Decorator",
+    "CustomCaret",
+    "PopupData",
+]
+
+wrap_variadic_function = true
