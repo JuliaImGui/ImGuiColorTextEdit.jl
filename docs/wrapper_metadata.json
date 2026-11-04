@@ -1,0 +1,1042 @@
+{
+  "AddMarker": {
+    "class": "TextEditor",
+    "line": 343
+  },
+  "AddNextOccurrence": {
+    "class": "TextEditor",
+    "line": 236
+  },
+  "AddSquiggle": {
+    "class": "TextEditor",
+    "line": 357
+  },
+  "AddSuggestion": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "AllCursorsHaveSelection": {
+    "class": "TextEditor",
+    "line": 239
+  },
+  "AnyCursorHasSelection": {
+    "class": "TextEditor",
+    "line": 238
+  },
+  "CanRedo": {
+    "class": "TextEditor",
+    "line": 225
+  },
+  "CanUndo": {
+    "class": "TextEditor",
+    "line": 224
+  },
+  "ClearChangeCallback": {
+    "class": "TextEditor",
+    "line": 371
+  },
+  "ClearCursors": {
+    "class": "TextEditor",
+    "line": 243
+  },
+  "ClearCustomCaretRenderer": {
+    "class": "TextEditor",
+    "line": 461
+  },
+  "ClearCustomLineNumberRenderer": {
+    "class": "TextEditor",
+    "line": 492
+  },
+  "ClearDeletor": {
+    "class": "TextEditor",
+    "line": 404
+  },
+  "ClearInsertor": {
+    "class": "TextEditor",
+    "line": 400
+  },
+  "ClearLineDecorator": {
+    "class": "TextEditor",
+    "line": 433
+  },
+  "ClearLineNumberContextMenuCallback": {
+    "class": "TextEditor",
+    "line": 506
+  },
+  "ClearMarkers": {
+    "class": "TextEditor",
+    "line": 344
+  },
+  "ClearSquiggles": {
+    "class": "TextEditor",
+    "line": 360
+  },
+  "ClearSuggestions": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "ClearText": {
+    "class": "TextEditor",
+    "line": 202
+  },
+  "ClearTextContextMenuCallback": {
+    "class": "TextEditor",
+    "line": 510
+  },
+  "ClearTextHoverCallback": {
+    "class": "TextEditor",
+    "line": 514
+  },
+  "ClearTransactionCallback": {
+    "class": "TextEditor",
+    "line": 393
+  },
+  "CloseFindReplaceWindow": {
+    "class": "TextEditor",
+    "line": 328
+  },
+  "Connect": {
+    "class": "TrieAutoComplete",
+    "line": 45
+  },
+  "Copy": {
+    "class": "TextEditor",
+    "line": 220
+  },
+  "CurrentCursorHasSelection": {
+    "class": "TextEditor",
+    "line": 242
+  },
+  "CursorHasSelection": {
+    "class": "TextEditor",
+    "line": 240
+  },
+  "Cut": {
+    "class": "TextEditor",
+    "line": 219
+  },
+  "DeindentLines": {
+    "class": "TextEditor",
+    "line": 531
+  },
+  "Destroy": {
+    "class": "TrieAutoComplete",
+    "line": 42
+  },
+  "Disconnect": {
+    "class": "TrieAutoComplete",
+    "line": 46
+  },
+  "DocPos2ScreenPos": {
+    "class": "TextEditor",
+    "line": 304
+  },
+  "DocPos2VisPos": {
+    "class": "TextEditor",
+    "line": 299
+  },
+  "FilterLines": {
+    "class": "TextEditor",
+    "line": 541
+  },
+  "FilterSelections": {
+    "class": "TextEditor",
+    "line": 535
+  },
+  "FindAll": {
+    "class": "TextEditor",
+    "line": 331
+  },
+  "FindNext": {
+    "class": "TextEditor",
+    "line": 330
+  },
+  "FindWordEnd": {
+    "class": "TextEditor",
+    "line": 316
+  },
+  "FindWordStart": {
+    "class": "TextEditor",
+    "line": 315
+  },
+  "FoldAroundLine": {
+    "class": "TextEditor",
+    "line": 518
+  },
+  "GetCurrentCursorPosition": {
+    "class": "TextEditor",
+    "line": 249
+  },
+  "GetCurrentCursorSelection": {
+    "class": "TextEditor",
+    "line": 252
+  },
+  "GetCursorPosition": {
+    "class": "TextEditor",
+    "line": 247
+  },
+  "GetCursorSelection": {
+    "class": "TextEditor",
+    "line": 250
+  },
+  "GetCursorText": {
+    "class": "TextEditor",
+    "line": 194
+  },
+  "GetDarkPalette": {
+    "class": "TextEditor",
+    "line": 592
+  },
+  "GetDecorationLeftMargin": {
+    "class": "TextEditor",
+    "line": 145
+  },
+  "GetDefaultPalette": {
+    "class": "TextEditor",
+    "line": 590
+  },
+  "GetDocPosAtMousePos": {
+    "class": "TextEditor",
+    "line": 257
+  },
+  "GetFirstVisibleColumn": {
+    "class": "TextEditor",
+    "line": 270
+  },
+  "GetFirstVisibleRow": {
+    "class": "TextEditor",
+    "line": 268
+  },
+  "GetGlyphWidth": {
+    "class": "CodePoint",
+    "line": 882
+  },
+  "GetLabel": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetLanguage": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetLanguageName": {
+    "class": "TextEditor",
+    "line": 748
+  },
+  "GetLastVisibleColumn": {
+    "class": "TextEditor",
+    "line": 271
+  },
+  "GetLastVisibleRow": {
+    "class": "TextEditor",
+    "line": 269
+  },
+  "GetLeftMargin": {
+    "class": "TextEditor",
+    "line": 143
+  },
+  "GetLightPalette": {
+    "class": "TextEditor",
+    "line": 593
+  },
+  "GetLineCount": {
+    "class": "TextEditor",
+    "line": 206
+  },
+  "GetLineHeight": {
+    "class": "TextEditor",
+    "line": 295
+  },
+  "GetLineSpacing": {
+    "class": "TextDiff",
+    "line": 33
+  },
+  "GetLineText": {
+    "class": "TextEditor",
+    "line": 195
+  },
+  "GetMainCursorPosition": {
+    "class": "TextEditor",
+    "line": 248
+  },
+  "GetMainCursorSelection": {
+    "class": "TextEditor",
+    "line": 251
+  },
+  "GetMiniMapColumns": {
+    "class": "TextEditor",
+    "line": 122
+  },
+  "GetNumberOfCursors": {
+    "class": "TextEditor",
+    "line": 246
+  },
+  "GetPalette": {
+    "class": "TextDiff",
+    "line": 49
+  },
+  "GetReplacementEnd": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetReplacementStart": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetSearchTerm": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetSearchTermEnd": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetSearchTermStart": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetSectionText": {
+    "class": "TextEditor",
+    "line": 193
+  },
+  "GetSideBySideMode": {
+    "class": "TextDiff",
+    "line": 29
+  },
+  "GetSuggestion": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetSuggestionCount": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetTabSize": {
+    "class": "TextDiff",
+    "line": 31
+  },
+  "GetText": {
+    "class": "TextEditor",
+    "line": 177
+  },
+  "GetTextLeftMargin": {
+    "class": "TextEditor",
+    "line": 147
+  },
+  "GetUndoIndex": {
+    "class": "TextEditor",
+    "line": 226
+  },
+  "GetUserData": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "GetWordAtMousePos": {
+    "class": "TextEditor",
+    "line": 258
+  },
+  "GrowSelections": {
+    "class": "TextEditor",
+    "line": 234
+  },
+  "HasChangeCallback": {
+    "class": "TextEditor",
+    "line": 372
+  },
+  "HasCustomCaretRenderer": {
+    "class": "TextEditor",
+    "line": 462
+  },
+  "HasCustomLineNumberRenderer": {
+    "class": "TextEditor",
+    "line": 493
+  },
+  "HasDeletor": {
+    "class": "TextEditor",
+    "line": 405
+  },
+  "HasFindString": {
+    "class": "TextEditor",
+    "line": 329
+  },
+  "HasInsertor": {
+    "class": "TextEditor",
+    "line": 401
+  },
+  "HasLanguage": {
+    "class": "TextEditor",
+    "line": 747
+  },
+  "HasLineDecorator": {
+    "class": "TextEditor",
+    "line": 434
+  },
+  "HasLineNumberContextMenuCallback": {
+    "class": "TextEditor",
+    "line": 507
+  },
+  "HasMarkers": {
+    "class": "TextEditor",
+    "line": 345
+  },
+  "HasPrevious": {
+    "class": "Iterator",
+    "line": 653
+  },
+  "HasSquiggles": {
+    "class": "TextEditor",
+    "line": 361
+  },
+  "HasTextContextMenuCallback": {
+    "class": "TextEditor",
+    "line": 511
+  },
+  "HasTextHoverCallback": {
+    "class": "TextEditor",
+    "line": 515
+  },
+  "HasTransactionCallback": {
+    "class": "TextEditor",
+    "line": 394
+  },
+  "InComment": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "InIdentifier": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "InNumber": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "InString": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "IndentLines": {
+    "class": "TextEditor",
+    "line": 530
+  },
+  "IsAutoIndentEnabled": {
+    "class": "TextEditor",
+    "line": 110
+  },
+  "IsBracketCloser": {
+    "class": "CodePoint",
+    "line": 940
+  },
+  "IsBracketOpener": {
+    "class": "CodePoint",
+    "line": 933
+  },
+  "IsCaretsVisible": {
+    "class": "TextEditor",
+    "line": 108
+  },
+  "IsCompletingPairedGlyphs": {
+    "class": "TextEditor",
+    "line": 137
+  },
+  "IsConnected": {
+    "class": "TrieAutoComplete",
+    "line": 47
+  },
+  "IsDocPosVisible": {
+    "class": "TextEditor",
+    "line": 307
+  },
+  "IsEastAsian": {
+    "class": "CodePoint",
+    "line": 881
+  },
+  "IsEmpty": {
+    "class": "TextEditor",
+    "line": 205
+  },
+  "IsFindReplaceEnabled": {
+    "class": "TextEditor",
+    "line": 106
+  },
+  "IsInsertSpacesOnTabs": {
+    "class": "TextEditor",
+    "line": 98
+  },
+  "IsLetter": {
+    "class": "CodePoint",
+    "line": 873
+  },
+  "IsLineFoldable": {
+    "class": "TextEditor",
+    "line": 523
+  },
+  "IsLineFolded": {
+    "class": "TextEditor",
+    "line": 524
+  },
+  "IsLineFoldingEnabled": {
+    "class": "TextEditor",
+    "line": 139
+  },
+  "IsLineHidden": {
+    "class": "TextEditor",
+    "line": 526
+  },
+  "IsLineVisible": {
+    "class": "TextEditor",
+    "line": 525
+  },
+  "IsLower": {
+    "class": "CodePoint",
+    "line": 879
+  },
+  "IsMatchingBrackets": {
+    "class": "CodePoint",
+    "line": 947
+  },
+  "IsMatchingPair": {
+    "class": "CodePoint",
+    "line": 929
+  },
+  "IsMiddleMousePanMode": {
+    "class": "TextEditor",
+    "line": 129
+  },
+  "IsMousePosOverGlyph": {
+    "class": "TextEditor",
+    "line": 255
+  },
+  "IsMousePosOverTextArea": {
+    "class": "TextEditor",
+    "line": 256
+  },
+  "IsNumber": {
+    "class": "CodePoint",
+    "line": 874
+  },
+  "IsOverwriteEnabled": {
+    "class": "TextEditor",
+    "line": 141
+  },
+  "IsPairCloser": {
+    "class": "CodePoint",
+    "line": 904
+  },
+  "IsPairOpener": {
+    "class": "CodePoint",
+    "line": 895
+  },
+  "IsReadOnlyEnabled": {
+    "class": "TextEditor",
+    "line": 104
+  },
+  "IsShowCurrentLineHighlightEnabled": {
+    "class": "TextEditor",
+    "line": 133
+  },
+  "IsShowLineNumbersEnabled": {
+    "class": "TextEditor",
+    "line": 118
+  },
+  "IsShowMiniMapEnabled": {
+    "class": "TextEditor",
+    "line": 120
+  },
+  "IsShowPanScrollIndicatorEnabled": {
+    "class": "TextEditor",
+    "line": 126
+  },
+  "IsShowScrollbarMiniMapEnabled": {
+    "class": "TextDiff",
+    "line": 43
+  },
+  "IsShowSpacesEnabled": {
+    "class": "TextDiff",
+    "line": 39
+  },
+  "IsShowTabsEnabled": {
+    "class": "TextDiff",
+    "line": 41
+  },
+  "IsShowWhitespacesEnabled": {
+    "class": "TextDiff",
+    "line": 37
+  },
+  "IsShowingMatchingBrackets": {
+    "class": "TextEditor",
+    "line": 135
+  },
+  "IsSmoothScrollingEnabled": {
+    "class": "TextEditor",
+    "line": 131
+  },
+  "IsUpper": {
+    "class": "CodePoint",
+    "line": 880
+  },
+  "IsVisPosOverGlyph": {
+    "class": "TextEditor",
+    "line": 310
+  },
+  "IsWhiteSpace": {
+    "class": "CodePoint",
+    "line": 876
+  },
+  "IsWord": {
+    "class": "CodePoint",
+    "line": 875
+  },
+  "IsWordWrapEnabled": {
+    "class": "TextDiff",
+    "line": 35
+  },
+  "IsXidContinue": {
+    "class": "CodePoint",
+    "line": 878
+  },
+  "IsXidStart": {
+    "class": "CodePoint",
+    "line": 877
+  },
+  "IterateIdentifiers": {
+    "class": "TextEditor",
+    "line": 766
+  },
+  "IterateUserData": {
+    "class": "TextEditor",
+    "line": 416
+  },
+  "LookupLanguage": {
+    "class": "TextEditor",
+    "line": 757
+  },
+  "LookupLanguageByExtension": {
+    "class": "TextEditor",
+    "line": 760
+  },
+  "MainCursorHasSelection": {
+    "class": "TextEditor",
+    "line": 241
+  },
+  "MoveDownLines": {
+    "class": "TextEditor",
+    "line": 533
+  },
+  "MoveUpLines": {
+    "class": "TextEditor",
+    "line": 532
+  },
+  "OpenFindReplaceWindow": {
+    "class": "TextEditor",
+    "line": 327
+  },
+  "Paste": {
+    "class": "TextEditor",
+    "line": 221
+  },
+  "Previous": {
+    "class": "Iterator",
+    "line": 654
+  },
+  "Redo": {
+    "class": "TextEditor",
+    "line": 223
+  },
+  "Render": {
+    "class": "TextDiff",
+    "line": 61
+  },
+  "ReplaceSectionText": {
+    "class": "TextEditor",
+    "line": 199
+  },
+  "ReplaceTextInAllCursors": {
+    "class": "TextEditor",
+    "line": 323
+  },
+  "ReplaceTextInCurrentCursor": {
+    "class": "TextEditor",
+    "line": 322
+  },
+  "ScrollToLine": {
+    "class": "TextEditor",
+    "line": 267
+  },
+  "SelectAll": {
+    "class": "TextEditor",
+    "line": 229
+  },
+  "SelectAllOccurrences": {
+    "class": "TextEditor",
+    "line": 237
+  },
+  "SelectAllOccurrencesOf": {
+    "class": "TextEditor",
+    "line": 321
+  },
+  "SelectFirstOccurrenceOf": {
+    "class": "TextEditor",
+    "line": 319
+  },
+  "SelectLine": {
+    "class": "TextEditor",
+    "line": 230
+  },
+  "SelectLines": {
+    "class": "TextEditor",
+    "line": 231
+  },
+  "SelectNextOccurrenceOf": {
+    "class": "TextEditor",
+    "line": 320
+  },
+  "SelectRegion": {
+    "class": "TextEditor",
+    "line": 232
+  },
+  "SelectToBrackets": {
+    "class": "TextEditor",
+    "line": 233
+  },
+  "SelectionToLowerCase": {
+    "class": "TextEditor",
+    "line": 536
+  },
+  "SelectionToUpperCase": {
+    "class": "TextEditor",
+    "line": 537
+  },
+  "SetAutoCompleteConfig": {
+    "class": "TextEditor",
+    "line": 862
+  },
+  "SetAutoIndentEnabled": {
+    "class": "TextEditor",
+    "line": 109
+  },
+  "SetAutoInsertSingleSuggestions": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetCallback": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetCaretsVisible": {
+    "class": "TextEditor",
+    "line": 107
+  },
+  "SetChangeCallback": {
+    "class": "TextEditor",
+    "line": 366
+  },
+  "SetColors": {
+    "class": "TextDiff",
+    "line": 46
+  },
+  "SetCompletePairedGlyphs": {
+    "class": "TextEditor",
+    "line": 136
+  },
+  "SetCursor": {
+    "class": "TextEditor",
+    "line": 275
+  },
+  "SetCustomCaretRenderer": {
+    "class": "TextEditor",
+    "line": 460
+  },
+  "SetCustomLineNumberRenderer": {
+    "class": "TextEditor",
+    "line": 491
+  },
+  "SetDecorationLeftMargin": {
+    "class": "TextEditor",
+    "line": 144
+  },
+  "SetDefaultPalette": {
+    "class": "TextEditor",
+    "line": 589
+  },
+  "SetDeletor": {
+    "class": "TextEditor",
+    "line": 403
+  },
+  "SetFindAllButtonLabel": {
+    "class": "TextEditor",
+    "line": 335
+  },
+  "SetFindButtonLabel": {
+    "class": "TextEditor",
+    "line": 334
+  },
+  "SetFindReplaceEnabled": {
+    "class": "TextEditor",
+    "line": 105
+  },
+  "SetFocus": {
+    "class": "TextDiff",
+    "line": 52
+  },
+  "SetImGuiContext": {
+    "class": "TextEditor",
+    "line": 1017
+  },
+  "SetInsertSpacesOnTabs": {
+    "class": "TextEditor",
+    "line": 97
+  },
+  "SetInsertor": {
+    "class": "TextEditor",
+    "line": 399
+  },
+  "SetLanguage": {
+    "class": "TextDiff",
+    "line": 44
+  },
+  "SetLanguageChangeCallback": {
+    "class": "TextEditor",
+    "line": 749
+  },
+  "SetLeftMargin": {
+    "class": "TextEditor",
+    "line": 142
+  },
+  "SetLineBreakConfig": {
+    "class": "TextEditor",
+    "line": 1010
+  },
+  "SetLineDecorator": {
+    "class": "TextEditor",
+    "line": 428
+  },
+  "SetLineFoldingEnabled": {
+    "class": "TextEditor",
+    "line": 138
+  },
+  "SetLineNumberContextMenuCallback": {
+    "class": "TextEditor",
+    "line": 505
+  },
+  "SetLineSpacing": {
+    "class": "TextDiff",
+    "line": 32
+  },
+  "SetMiddleMousePanMode": {
+    "class": "TextEditor",
+    "line": 127
+  },
+  "SetMiddleMouseScrollMode": {
+    "class": "TextEditor",
+    "line": 128
+  },
+  "SetMiniMapColumns": {
+    "class": "TextEditor",
+    "line": 121
+  },
+  "SetNoSuggestionsLabel": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetOverwriteEnabled": {
+    "class": "TextEditor",
+    "line": 140
+  },
+  "SetPalette": {
+    "class": "TextDiff",
+    "line": 48
+  },
+  "SetReadOnlyEnabled": {
+    "class": "TextEditor",
+    "line": 103
+  },
+  "SetReplaceAllButtonLabel": {
+    "class": "TextEditor",
+    "line": 337
+  },
+  "SetReplaceButtonLabel": {
+    "class": "TextEditor",
+    "line": 336
+  },
+  "SetReplacementEnd": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "SetReplacementStart": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "SetShowCurrentLineHighlightEnabled": {
+    "class": "TextEditor",
+    "line": 132
+  },
+  "SetShowLineNumbersEnabled": {
+    "class": "TextEditor",
+    "line": 117
+  },
+  "SetShowMatchingBrackets": {
+    "class": "TextEditor",
+    "line": 134
+  },
+  "SetShowMiniMapEnabled": {
+    "class": "TextEditor",
+    "line": 119
+  },
+  "SetShowPanScrollIndicatorEnabled": {
+    "class": "TextEditor",
+    "line": 125
+  },
+  "SetShowScrollbarMiniMapEnabled": {
+    "class": "TextDiff",
+    "line": 42
+  },
+  "SetShowSpacesEnabled": {
+    "class": "TextDiff",
+    "line": 38
+  },
+  "SetShowTabsEnabled": {
+    "class": "TextDiff",
+    "line": 40
+  },
+  "SetShowWhitespacesEnabled": {
+    "class": "TextDiff",
+    "line": 36
+  },
+  "SetSideBySideMode": {
+    "class": "TextDiff",
+    "line": 28
+  },
+  "SetSmoothScrollingEnabled": {
+    "class": "TextEditor",
+    "line": 130
+  },
+  "SetSuggestionWidth": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetSuggestionsPromise": {
+    "class": "AutoCompleteState",
+    "line": -1
+  },
+  "SetTabSize": {
+    "class": "TextDiff",
+    "line": 30
+  },
+  "SetText": {
+    "class": "TextDiff",
+    "line": 55
+  },
+  "SetTextContextMenuCallback": {
+    "class": "TextEditor",
+    "line": 509
+  },
+  "SetTextHoverCallback": {
+    "class": "TextEditor",
+    "line": 513
+  },
+  "SetTextLeftMargin": {
+    "class": "TextEditor",
+    "line": 146
+  },
+  "SetTriggerCharacters": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetTriggerDelay": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetTriggerInComments": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetTriggerInStrings": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetTriggerOnShortcut": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetTriggerOnTyping": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetTriggerShortcut": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetUserData": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetWordCharacters": {
+    "class": "AutoCompleteConfig",
+    "line": -1
+  },
+  "SetWordWrapEnabled": {
+    "class": "TextDiff",
+    "line": 34
+  },
+  "ShrinkSelections": {
+    "class": "TextEditor",
+    "line": 235
+  },
+  "SpacesToTabs": {
+    "class": "TextEditor",
+    "line": 543
+  },
+  "StripTrailingWhitespaces": {
+    "class": "TextEditor",
+    "line": 540
+  },
+  "TabsToSpaces": {
+    "class": "TextEditor",
+    "line": 542
+  },
+  "ToLower": {
+    "class": "CodePoint",
+    "line": 884
+  },
+  "ToPairCloser": {
+    "class": "CodePoint",
+    "line": 913
+  },
+  "ToPairOpener": {
+    "class": "CodePoint",
+    "line": 921
+  },
+  "ToUpper": {
+    "class": "CodePoint",
+    "line": 883
+  },
+  "ToggleAtLine": {
+    "class": "TextEditor",
+    "line": 520
+  },
+  "ToggleComments": {
+    "class": "TextEditor",
+    "line": 534
+  },
+  "Undo": {
+    "class": "TextEditor",
+    "line": 222
+  },
+  "UnfoldAll": {
+    "class": "TextEditor",
+    "line": 521
+  },
+  "UnfoldAroundLine": {
+    "class": "TextEditor",
+    "line": 519
+  },
+  "VisPos2DocPos": {
+    "class": "TextEditor",
+    "line": 300
+  },
+  "Write": {
+    "class": "CodePoint",
+    "line": 872
+  }
+}
