@@ -46,7 +46,7 @@ end
 ```
 
 There's a slightly larger example in
-[`examples/editor.jl`](https://github.com/JuliaImGui/ImGuiColorTextEdit.jl/blob/main/examples/editor.jl),
+[`examples/editor.jl`](https://github.com/JuliaImGui/ImGuiColorTextEdit.jl/blob/master/examples/editor.jl),
 which you can run with:
 ```bash
 julia --project=examples examples/editor.jl
