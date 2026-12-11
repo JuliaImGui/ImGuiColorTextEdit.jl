@@ -1,5 +1,8 @@
 # ImGuiColorTextEdit.jl
 
+[![](https://img.shields.io/badge/docs-stable-blue.svg)](https://juliaimgui.github.io/ImGuiDocs.jl/imguicolortextedit/stable)
+[![](https://img.shields.io/badge/docs-dev-blue.svg)](https://juliaimgui.github.io/ImGuiDocs.jl/imguicolortextedit/dev)
+
 Julia bindings for
 [ImGuiColorTextEdit](https://github.com/goossens/ImGuiColorTextEdit), a
 syntax-highlighting code editor widget for [Dear
